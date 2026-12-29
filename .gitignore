@@ -1,0 +1,59 @@
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Local data ----------
+data/uploads/*
+data/processed/*
+data/db/*
+data/qdrant/*
+!data/qdrant/meta.json
+!data/uploads/.gitkeep
+!data/processed/.gitkeep
+!data/db/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+logs/*
+!logs/.gitkeep
+*.log
+
+# ---------- Model caches ----------
+.cache/
+huggingface/
+models/
+
+# ---------- Streamlit ----------
+.streamlit/secrets.toml
+
+# ---------- IDE / OS ----------
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local development files
+.vscode/
+data/qdrant/
